@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b127a990-dcdd-4f87-a156-e882f5293a97",
+    "name": "John Doe",
+    "email": "john@example.com"
+  },
+  {
+    "id": "d11aed6b-9c68-4637-ab7c-f13a2374765d",
+    "name": "John Doe",
+    "email": "john@example.com"
+  },
+  {
+    "id": "48afaf2e-53c0-49ef-b87b-110742e62ed7",
+    "name": "Jane Smith",
+    "email": "jane@example.com"
+  }
+]
